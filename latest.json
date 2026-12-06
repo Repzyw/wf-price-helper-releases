@@ -1,0 +1,10 @@
+{
+  "version": "3.0.0",
+  "notes": "v3.0.0 正式版：深度性能与稳定性精修，内置 GitHub Releases 自动更新。",
+  "size": 137365096,
+  "sha256": "302a49f979563f429899eb45df9e111204d50fda6e48b71a966c8bbf40b932a8",
+  "download_urls": [
+    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.0/WF_Price_Helper.exe"
+  ],
+  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.0"
+}
