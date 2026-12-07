@@ -1,10 +1,10 @@
 {
-  "version": "3.0.0",
-  "notes": "v3.0.0 正式版：深度性能与稳定性精修，内置 GitHub Releases 自动更新。",
-  "size": 137365096,
-  "sha256": "302a49f979563f429899eb45df9e111204d50fda6e48b71a966c8bbf40b932a8",
+  "version": "3.0.1",
+  "notes": "1. 新增 Warframe.Market 站内私聊中心（订单中心 → 私聊）：社交分栏宽气泡界面、0ms 秒切缓存与预取、单条/批量一键翻译为中文、中文回复译为外语直发、顶栏快捷复制 /invite 与 /w hi；\n2. 新增 WFM 站内新私信后台自动提醒：设置页「通知与防打扰」可调关闭 / 15 / 30 / 60 秒轮询，支持桌面弹窗提醒（附中文译文预览）与点击直达对应会话；\n3. 聊天翻译自动保护 Warframe 紫卡英文词缀（如 crita-acrican / cali-satides / toxi-decipia），避免误翻为乱码中文；\n4. 修正 1999 霍瓦尼亚日历中 FormaAuraBlueprint 译名为官方「全能 Forma 蓝图」；\n5. 核心检索与匹配热路径重构提速（聊天术语匹配 137x、物品链接联想 103x、WFM 全量目录检索 21x、部件匹配缓存加速）；\n6. 修复买单护栏 0 白金钳位、歧视词条有符号负数反转、更新器空主机 URL 校验与私聊切换短暂白框弹窗。",
+  "size": 137412272,
+  "sha256": "8367afafe03d06c1951fc7e463b66c13c39ccd13119bd8f7db530a965818fa28",
   "download_urls": [
-    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.0/WF_Price_Helper.exe"
+    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe"
   ],
-  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.0"
+  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.1"
 }
