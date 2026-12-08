@@ -1,14 +1,14 @@
 {
-  "version": "3.0.1",
-  "notes": "1. 新增 Warframe.Market 站内私聊中心（订单中心 → 私聊）：社交分栏宽气泡界面、0ms 秒切缓存与预取、单条/批量一键翻译为中文、中文回复译为外语直发、顶栏快捷复制 /invite 与 /w hi；\n2. 新增 WFM 站内新私信后台自动提醒：设置页「通知与防打扰」可调关闭 / 15 / 30 / 60 秒轮询，支持桌面弹窗提醒（附中文译文预览）与点击直达对应会话；\n3. 聊天翻译自动保护 Warframe 紫卡英文词缀（如 crita-acrican / cali-satides / toxi-decipia），避免误翻为乱码中文；\n4. 修正 1999 霍瓦尼亚日历中 FormaAuraBlueprint 译名为官方「全能 Forma 蓝图」；\n5. 核心检索与匹配热路径重构提速（聊天术语匹配 137x、物品链接联想 103x、WFM 全量目录检索 21x、部件匹配缓存加速）；\n6. 修复买单护栏 0 白金钳位、歧视词条有符号负数反转、更新器空主机 URL 校验与私聊切换短暂白框弹窗。",
-  "size": 137412272,
-  "sha256": "8367afafe03d06c1951fc7e463b66c13c39ccd13119bd8f7db530a965818fa28",
+  "version": "3.0.2",
+  "notes": "1. 右侧世界状态栏升级：原「蹲守裂隙」升级为「蹲守任务」，汇总展示全部命中的赏金、裂隙、警报、入侵与午夜电波币商店任务（点击赏金直达对应地区弹窗）；命中仲裁蹲守规则时在「当前仲裁」卡片旁显示金色星标；\n2. 自更新引擎与无代理下载全面加固：优先 testingcf.jsdelivr.net 避免 Fastly 缓存滞后，内置国内 GitHub Release 多源加速镜像兜底与严格 SHA256/HTML/体积防线，系统代理遇 WinError 10061 拒连自动静默回退直连并输出明确中文提示，更新弹窗状态文字自动换行；设置页按钮更名为「自动检查更新」且零溢出；\n3. 修复思源黑体（Noto Sans SC）等可变字体在 Windows DirectWrite 下 font-weight: 600 退化为 Thin 100 细丝断笔的问题，全局统一采用标准 Bold (700) 字重；\n4. 深度审查与形式化不变量修复：修正 SemVer 预发布版本号比较（预发布恒小于同号正式版）、解除 Arca Scisco / Radius / visitor 等官方词与常用英文词被误冻为紫卡词缀、修复 WFM 私信同文本新时间戳漏提醒、加固私聊消息缓存主线程独占/删除未读同步/隐藏脏刷新/批量翻译失败恢复及更新清单畸形输入容错。",
+  "size": 137424579,
+  "sha256": "7c6c7beb9fdb9df02baef6a0b89d1606b4fb6e1ea46bab3f014b8d5e189774e1",
   "download_urls": [
-    "https://edgeone.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe",
-    "https://hk.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe",
-    "https://ghfile.geekertao.top/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe",
-    "https://gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe",
-    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.1/WF_Price_Helper.exe"
+    "https://edgeone.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
+    "https://hk.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
+    "https://ghfile.geekertao.top/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
+    "https://gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
+    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe"
   ],
-  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.1"
+  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.2"
 }
