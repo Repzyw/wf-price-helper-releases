@@ -1,14 +1,14 @@
 {
-  "version": "3.0.2",
-  "notes": "1. 右侧世界状态栏升级：原「蹲守裂隙」升级为「蹲守任务」，汇总展示全部命中的赏金、裂隙、警报、入侵与午夜电波币商店任务（点击赏金直达对应地区弹窗）；命中仲裁蹲守规则时在「当前仲裁」卡片旁显示金色星标；\n2. 自更新引擎与无代理下载全面加固：优先 testingcf.jsdelivr.net 避免 Fastly 缓存滞后，内置国内 GitHub Release 多源加速镜像兜底与严格 SHA256/HTML/体积防线，系统代理遇 WinError 10061 拒连自动静默回退直连并输出明确中文提示，更新弹窗状态文字自动换行；设置页按钮更名为「自动检查更新」且零溢出；\n3. 修复思源黑体（Noto Sans SC）等可变字体在 Windows DirectWrite 下 font-weight: 600 退化为 Thin 100 细丝断笔的问题，全局统一采用标准 Bold (700) 字重；\n4. 深度审查与形式化不变量修复：修正 SemVer 预发布版本号比较（预发布恒小于同号正式版）、解除 Arca Scisco / Radius / visitor 等官方词与常用英文词被误冻为紫卡词缀、修复 WFM 私信同文本新时间戳漏提醒、加固私聊消息缓存主线程独占/删除未读同步/隐藏脏刷新/批量翻译失败恢复及更新清单畸形输入容错。",
-  "size": 137424579,
-  "sha256": "7c6c7beb9fdb9df02baef6a0b89d1606b4fb6e1ea46bab3f014b8d5e189774e1",
+  "version": "3.1.0",
+  "notes": "1. 桌面界面焕新，新增四套主题、三组字体搭配和 80% 至 120% 界面缩放。\n2. 市场查价页有可售库存时可直接上架。Mod 和赋能按等级统计，确认提交前再次核对库存。\n3. Loid 的 6 个赋能组合包均可点开查看奖池、价格与估值权重。\n4. 新增熔城联盟和福尔图娜·夜帽赏金。支持识别本轮截图并对照终绽休息室双路线，按区域标明普通和钢铁之路的等级与奖励。\n5. 放大遗物奖励名称和报价，改善紫卡长词条排版，修复分析浮窗松开鼠标后仍跟随的问题，移除分析浮窗的叫卖按钮。\n6. 修复启动时任务栏闪出多个窗口、仓库首次打开异常、虚空商人杜卡德图标裁切和部分全局快捷键失效。",
+  "size": 139143771,
+  "sha256": "011c95de602b0641e3256d9a7b076b78f9367862ba69b5912db6785a84435d48",
   "download_urls": [
-    "https://edgeone.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
-    "https://hk.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
-    "https://ghfile.geekertao.top/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
-    "https://gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe",
-    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.0.2/WF_Price_Helper.exe"
+    "https://edgeone.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.1.0/WF_Price_Helper.exe",
+    "https://hk.gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.1.0/WF_Price_Helper.exe",
+    "https://ghfile.geekertao.top/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.1.0/WF_Price_Helper.exe",
+    "https://gh-proxy.org/https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.1.0/WF_Price_Helper.exe",
+    "https://github.com/Repzyw/wf-price-helper-releases/releases/download/v3.1.0/WF_Price_Helper.exe"
   ],
-  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.0.2"
+  "mirror_page_url": "https://github.com/Repzyw/wf-price-helper-releases/releases/tag/v3.1.0"
 }
